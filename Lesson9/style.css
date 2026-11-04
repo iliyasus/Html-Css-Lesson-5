@@ -1,0 +1,287 @@
+* {
+    margin: 10px;
+    padding: 0;
+    font-family: sans-serif;
+    color: #274C5B;
+}
+
+.header-block{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.logo img{
+    width: 92px;
+}
+
+header nav{
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+
+header nav a{
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10px;
+    background-color: #fff;
+}
+
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    min-height: 660px;
+}
+
+.hero-text,
+.hero-content h5{
+    color: black;
+}
+
+.hero-text{
+    width: 54%;
+}
+
+.hero-text h1{
+    width: 794px;
+    font-size: 72px;
+    font-weight: 400;
+}
+
+.hero-content h5{
+    width: 445px;
+    margin-top: 16px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+
+.hero-image{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: auto;
+}
+
+.hero-image img{
+    height: auto;
+}
+
+.hero-image img:first-child{
+    width: 24%;
+    height: 493px;
+}
+
+.hero-image img:last-child{
+    width: 49%;
+}
+
+.about{
+    display: flex;
+    justify-content: space-between;
+    gap: 48px;
+    max-width: 1200px;
+    margin: 80px auto 40px;
+    padding: 0 24px;
+    color: #24292d;
+}
+
+.about-title{
+    flex: 0 1 43%;
+    margin: 0;
+    color: inherit;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.about-content{
+    flex: 0 1 45%;
+    margin: 0;
+}
+
+.about-text{
+    margin: 0;
+}
+
+.about-text p{
+    margin: 0 0 12px;
+    color: inherit;
+    font-size: 13px;
+}
+
+.about-info{
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin: 34px 0 0;
+}
+
+.about-info-item p{
+    margin: 0;
+    color: inherit;
+    font-size: 12px;
+}
+
+.about-info-item .about-number{
+    margin-bottom: 2px;
+    font-size: 24px;
+}
+
+.about-info-item{
+    margin: 0;
+}
+
+.steps{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    max-width: 1200px;
+    margin: 80px auto 40px;
+    padding: 0 24px;
+    color: #24292d;
+}
+
+.steps-title{
+    margin: 0;
+    color: inherit;
+    font-size: 48px;
+    font-weight: 400;
+}
+
+.steps-content{
+    margin: 0;
+}
+
+.steps-intro{
+    margin: 0 0 22px;
+    color: inherit;
+    font-size: 13px;
+}
+
+.steps-list{
+    margin: 0;
+}
+
+.step{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 0;
+    padding: 20px 0;
+    border-bottom: 1px solid #8a8a8a;
+}
+
+.step h3{
+    margin: 0;
+    color: inherit;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.step p{
+    margin: 0;
+    color: inherit;
+    font-size: 13px;
+}
+
+@media (max-width: 700px){
+    .header-block{
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    header nav{
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 8px;
+        margin: 0;
+        margin-left: auto;
+        text-align: right;
+    }
+
+    header nav a{
+        margin: 0;
+    }
+
+    .hero-content{
+        min-height: 0;
+        padding: 0 20px 20px;
+    }
+
+    .hero-text{
+        width: 100%;
+        color: black;
+    }
+
+    .hero-text h1{
+        width: 100%;
+        font-size: clamp(30px, 9vw, 44px);
+    }
+
+    .hero-content h5{
+        width: 100%;
+        color: black;
+    }
+
+    .hero-image{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        margin-top: 28px;
+    }
+
+    .hero-image img:first-child,
+    .hero-image img:last-child{
+        width: 100%;
+        height: auto;
+    }
+
+    .about{
+        flex-direction: column;
+        gap: 24px;
+        margin: 48px 0 24px;
+        padding: 0 20px;
+    }
+
+    .about-title,
+    .about-content{
+        flex-basis: auto;
+    }
+
+    .about-info{
+        gap: 16px;
+        margin-top: 24px;
+    }
+
+    .steps{
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin: 48px 0 24px;
+        padding: 0 20px;
+    }
+
+    .step{
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 16px 0;
+    }
+
+    .step h3{
+        font-size: 21px;
+    }
+}
