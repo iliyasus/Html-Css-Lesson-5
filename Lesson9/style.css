@@ -245,8 +245,10 @@ header {
         margin-top: 28px;
     }
 
-    .hero-image img:first-child,
-    .hero-image img:last-child{
+    .hero-image :first-child{
+        display: none;
+    }
+    .hero-image :last-child{
         width: 100%;
         height: auto;
     }
