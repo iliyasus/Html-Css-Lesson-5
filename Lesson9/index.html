@@ -1,93 +1,143 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Мебель на заказ</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header class="header">
-        <div class="header-block">
-            <div class="logo">
-                <img src="images/logo.png" alt="Logo">
+    <header>
+        <div class="header-inner container">
+            <div class="header-logo">
+                <img src="images/logo.png" alt="Логотип">
             </div>
-
-
-            <nav class="menu">
+            <nav class="header-nav">
                 <a href="#about">О нас</a>
+                <a href="#about">Материалы</a>
                 <a href="#projects">Проекты</a>
-                <a href="#materials">Материалы</a>
-                <a href="#reviews">Отзывы</a>
+                <a href="#">Отзывы</a>
             </nav>
         </div>
     </header>
-    <div class ="hero">
-        <div class="hero-content">
-            <div class="hero-text">
-                <h1>Эксклюзивная и нестандартная мебель для дома</h1>
-                <h5>Мы можем произвести любую мебель для вашего проекта и найти производственное решение любой задумки.</h5>
+    <main>
+        <section class="hero section">
+            <div class="hero-inner container">
+                <h1 class="hero-text">Эксклюзивная и нестандартная мебель для дома</h1>
+                <div class="hero-content">
+                    <div class="hero-content-left">
+                        <p>Мы можем произвести любую мебель
+                            для вашего проекта и найти производственное
+                            решение любой задумки.</p>
+                        <img src="images/hero-image1.png" alt="Пример мебели для дома">
+                    </div>
+                    <div class="hero-content-right">
+                        <img src="images/hero-image2.png" alt="Интерьер с мебелью на заказ">
+                    </div>
+                </div>
             </div>
-            <div class="hero-image">
-                <img src="images/hero-image1.png" alt="Hero Image">
-                <img src="images/hero-image2.png" alt="Hero Image 2">
-            </div>
-        </div>
-    </div>
+        </section>
+        <section class="about section" id="about">
+            <div class="about-inner container">
+                <div class="about-maintText">
+                    <span class="about-title-desktop">
+                        Более 5 лет создаем мебель для вашего комфорта
+                    </span>
+                    <span class="about-title-mobile">О компании</span>
+                </div>
+                <div class="about-content">
+                    <div class="about-content-start">
+                        <span>
+                            Мы — команда профессионалов, которые могут
+                            произвести любую мебель для вашего проекта,
+                            а также найти производственное решение любой задумки.
+                        </span>
+                        <span>
+                            Наша основная цель — реализовывать самые смелые
+                            задумки, и делать это качественно и аккуратно.
+                        </span>
+                        <span>
+                            В качестве материалов мы используем
+                            натуральные — стекло, дерево, бетон, камень,
+                            металл и эпоксидную смолу.
+                        </span>
+                    </div>
+                    <div class="about-content-end">
+                        <div class="about-content-end-info">
+                            <p>1 год</p>
+                            <span>гарантии на всю продукцию</span>
+                        </div>
+                        <div class="about-content-end-info">
+                            <p>300+</p>
+                            <span>выполненных проектов</span>
 
-    <section class="about" id="about">
-        <h2 class="about-title">Более 5 лет создаем мебель для вашего комфорта</h2>
-        <div class="about-content">
-            <div class="about-text">
-                <p>Мы — команда профессионалов, которые могут произвести любую мебель для вашего проекта, а также найти производственное решение любой задумки.</p>
-                <p>Наша основная цель — реализовывать самые смелые задумки, и делать это качественно и аккуратно.</p>
-                <p>В качестве материалов мы используем натуральные — стекло, дерево, бетон, камень, металл и эпоксидную смолу.</p>
-            </div>
-            <div class="about-info">
-                <div class="about-info-item">
-                    <p class="about-number">1 год</p>
-                    <p>гарантии на всю продукцию</p>
-                </div>
-                <div class="about-info-item">
-                    <p class="about-number">300+</p>
-                    <p>выполненных проектов</p>
-                </div>
-                <div class="about-info-item">
-                    <p class="about-number">15 дней</p>
-                    <p>срок производства</p>
+                        </div>
+                        <div class="about-content-end-info">
+                            <p>15 дней</p>
+                            <span>срок производства</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <section class="steps" id="steps">
-        <h2 class="steps-title">Как мы работаем</h2>
-        <div class="steps-content">
-            <p class="steps-intro">Алгоритм работы с нами для удобства и понимания проекта</p>
-            <div class="steps-list">
-                <article class="step">
-                    <h3>Идея</h3>
-                    <p>Клиент приходит к нам с идеей. Это может быть изображение, эскиз или другой референс. А мы думаем над тем, как это реализовать, делаем технические чертежи и предлагаем решения по материалам.</p>
-                </article>
-                <article class="step">
-                    <h3>Техническое задание</h3>
-                    <p>Вместе с клиентом формулируем корректное ТЗ, которое включает в себя визуализацию изделия, эскизный чертёж с габаритами, информацию по материалам и отделке, срок реализации проекта и другие обязательные пункты.</p>
-                </article>
-                <article class="step">
-                    <h3>Коммерческое предложение</h3>
-                    <p>Предпочтительно используем натуральные материалы. Но любую смету можем оптимизировать, упростив материалы или конструктив. Сможем подстроиться под бюджет клиента и согласуем коммерческое предложение.</p>
-                </article>
-                <article class="step">
-                    <h3>Подготовка рабочего проекта</h3>
-                    <p>Создадим рабочую документацию и чертежи. Это фундамент качественного производства. На этом этапе утверждаем с клиентом все габариты и материалы, чертежи и приступаем к производству.</p>
-                </article>
-                <article class="step">
-                    <h3>Производство и монтаж</h3>
-                    <p>Производство занимает от 15 рабочих дней, в зависимости от сложности и объёма. Монтажом тоже занимаемся самостоятельно. Ведь мы это сделаем быстро и аккуратно.</p>
-                </article>
+        </section>
+        <section class="steps section" id="steps">
+            <h2 class="steps-title">Как мы работаем</h2>
+            <div class="steps-content">
+                <p class="steps-intro">Алгоритм работы с нами для удобства и понимания проекта</p>
+                <div class="steps-list">
+                    <article class="step">
+                        <h3>Идея</h3>
+                        <p>Клиент приходит к нам с идеей. Это может быть изображение, эскиз или другой референс. А мы думаем над тем, как это реализовать, делаем технические чертежи и предлагаем решения по материалам.</p>
+                    </article>
+                    <article class="step">
+                        <h3>Техническое задание</h3>
+                        <p>Вместе с клиентом формулируем корректное ТЗ, которое включает в себя визуализацию изделия, эскизный чертёж с габаритами, информацию по материалам и отделке, срок реализации проекта и другие обязательные пункты.</p>
+                    </article>
+                    <article class="step">
+                        <h3>Коммерческое предложение</h3>
+                        <p>Предпочтительно используем натуральные материалы. Но любую смету можем оптимизировать, упростив материалы или конструктив. Сможем подстроиться под бюджет клиента и согласуем коммерческое предложение.</p>
+                    </article>
+                    <article class="step">
+                        <h3>Подготовка рабочего проекта</h3>
+                        <p>Создадим рабочую документацию и чертежи. Это фундамент качественного производства. На этом этапе утверждаем с клиентом все габариты и материалы, чертежи и приступаем к производству.</p>
+                    </article>
+                    <article class="step">
+                        <h3>Производство и монтаж</h3>
+                        <p>Производство занимает от 15 рабочих дней, в зависимости от сложности и объёма. Монтажом тоже занимаемся самостоятельно. Ведь мы это сделаем быстро и аккуратно.</p>
+                    </article>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+        <section class="form section" id="projects">
+            <div class="form-inner container">
+                <div class="form-inner-img">
+                    <img src="images/form-image.png" alt="Мебель в интерьере">
+                </div>
+                <div class="form-inner-ticket">
+                    <div class="form-inner-ticket-text">
+                        <p>Хотите заказать проект?</p>
+                        <span>Оставьте заявку, и мы вам перезвоним</span>
+                    </div>
+                    <form>
+                        <input type="text" placeholder="Имя" aria-label="Имя">
+                        <input type="email" placeholder="E-mail" aria-label="E-mail" required>
+                        <input type="tel" placeholder="Телефон" aria-label="Телефон" required>
+                        <button type="submit">Отправить заявку</button>
+                    </form>
+                    <div class="form-inner-download">
+                        <a href="#">
+                            <img src="images/appStore.png" alt="Скачать в App Store">
+                        </a>
+                        <a href="#">
+                            <img src="images/googlePlay.png" alt="Скачать в Google Play">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
 </body>
 </html>
