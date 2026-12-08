@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 525" role="img" aria-labelledby="title">
+  <title id="title">Яркие картины в художественной галерее</title>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#f0d7b5"/>
+      <stop offset="1" stop-color="#d6b99b"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h1200v525H0z"/>
+  <path fill="#b18c70" d="M0 462h1200v63H0z"/>
+  <path fill="#eadac7" d="M0 450h1200v14H0z"/>
+  <g transform="rotate(-3 290 240)">
+    <path fill="#fff9ee" d="M119 69h322v315H119z"/>
+    <path fill="#dd694e" d="M145 94h270v265H145z"/>
+    <circle cx="285" cy="205" r="78" fill="#f3cb68"/>
+    <path fill="#3c5960" d="M145 305q80-121 144-33t126-41v128H145z"/>
+    <path fill="#f3a481" d="M145 331q76-84 145-32t125-23v83H145z"/>
+  </g>
+  <g transform="rotate(3 848 234)">
+    <path fill="#fff9ee" d="M679 58h333v324H679z"/>
+    <path fill="#356c63" d="M706 85h279v270H706z"/>
+    <path fill="#efb967" d="m724 326 90-183 86 183z"/>
+    <path fill="#d85f4c" d="M835 159h110v111H835z"/>
+    <circle cx="778" cy="164" r="31" fill="#f5d894"/>
+    <path fill="#e8d8ba" d="M706 327q70-93 138 0t141 0v28H706z"/>
+  </g>
+  <path fill="#6c5241" d="M275 461h650v8H275z"/>
+  <path fill="#6c5241" d="M332 469h8v45h-8zm526 0h8v45h-8z"/>
+  <path fill="#c19b7c" d="M0 514h1200v11H0z"/>
+</svg>
